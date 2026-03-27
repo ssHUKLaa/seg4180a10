@@ -1,0 +1,149 @@
+{
+    "uid": "e7e8e217-acfc-4c01-a879-fc37b5ff5c3f",
+    "name": "54_NearestNeighbors",
+    "preprocessing": [
+        {
+            "scale": [
+                {
+                    "scale": [
+                        0.8468694873883521,
+                        0.44187529042797724,
+                        1.7625065060343588,
+                        0.760358283175022
+                    ],
+                    "mean": [
+                        5.814814814814816,
+                        3.025925925925926,
+                        3.7620370370370373,
+                        1.1981481481481482
+                    ],
+                    "var": [
+                        0.7171879286694103,
+                        0.19525377229080926,
+                        3.1064291838134435,
+                        0.5781447187928669
+                    ],
+                    "n_samples_seen": 108,
+                    "n_features_in": 4,
+                    "columns": [
+                        "sepal length (cm)",
+                        "sepal width (cm)",
+                        "petal length (cm)",
+                        "petal width (cm)"
+                    ],
+                    "scale_method": "scale_normal"
+                }
+            ],
+            "categorical_y": {
+                "0": 0,
+                "1": 1,
+                "2": 2
+            },
+            "ml_task": "multiclass_classification",
+            "params": {
+                "columns_preprocessing": {
+                    "sepal length (cm)": [
+                        "scale_normal"
+                    ],
+                    "sepal width (cm)": [
+                        "scale_normal"
+                    ],
+                    "petal length (cm)": [
+                        "scale_normal"
+                    ],
+                    "petal width (cm)": [
+                        "scale_normal"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "categorical_to_int"
+                ],
+                "ml_task": "multiclass_classification"
+            }
+        }
+    ],
+    "learners": [
+        {
+            "library_version": "1.8.0",
+            "algorithm_name": "k-Nearest Neighbors",
+            "algorithm_short_name": "Nearest Neighbors",
+            "uid": "8920b584-b34e-4bef-8595-02c372ebf51b",
+            "params": {
+                "model_type": "Nearest Neighbors",
+                "ml_task": "multiclass_classification",
+                "n_jobs": -1,
+                "seed": 44,
+                "n_neighbors": 7,
+                "weights": "uniform",
+                "num_class": 3,
+                "explain_level": 1
+            },
+            "name": "learner_fold_0"
+        }
+    ],
+    "params": {
+        "additional": {
+            "max_rows_limit": 100000,
+            "max_cols_limit": 100
+        },
+        "preprocessing": {
+            "columns_preprocessing": {
+                "sepal length (cm)": [
+                    "scale_normal"
+                ],
+                "sepal width (cm)": [
+                    "scale_normal"
+                ],
+                "petal length (cm)": [
+                    "scale_normal"
+                ],
+                "petal width (cm)": [
+                    "scale_normal"
+                ]
+            },
+            "target_preprocessing": [
+                "na_exclude",
+                "categorical_to_int"
+            ],
+            "ml_task": "multiclass_classification"
+        },
+        "validation_strategy": {
+            "validation_type": "split",
+            "train_ratio": 0.9,
+            "shuffle": true,
+            "stratify": true,
+            "X_path": "AutoML_2\\X.data",
+            "y_path": "AutoML_2\\y.data",
+            "results_path": "AutoML_2"
+        },
+        "learner": {
+            "model_type": "Nearest Neighbors",
+            "ml_task": "multiclass_classification",
+            "n_jobs": -1,
+            "seed": 44,
+            "n_neighbors": 7,
+            "weights": "uniform",
+            "num_class": 3,
+            "explain_level": 1
+        },
+        "automl_random_state": 42,
+        "ml_task": "multiclass_classification",
+        "explain_level": 1,
+        "name": "54_NearestNeighbors",
+        "status": "initialized",
+        "final_loss": null,
+        "train_time": null,
+        "data_type": "original",
+        "max_time_for_learner": 60
+    },
+    "saved": [
+        "54_NearestNeighbors\\learner_fold_0.k_neighbors"
+    ],
+    "predictions_fname": "54_NearestNeighbors\\predictions_validation.csv",
+    "metric_name": "accuracy",
+    "final_loss": "-0.9166666666666666",
+    "train_time": 0.6181726455688477,
+    "is_stacked": false,
+    "joblib_version": "1.5.3"
+}

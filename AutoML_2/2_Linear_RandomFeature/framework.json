@@ -1,0 +1,149 @@
+{
+    "uid": "6fa6cab3-dda1-4ca0-95ee-508869c2b827",
+    "name": "2_Linear_RandomFeature",
+    "preprocessing": [
+        {
+            "scale": [
+                {
+                    "scale": [
+                        0.8468694873883521,
+                        0.44187529042797724,
+                        1.7625065060343588,
+                        0.760358283175022
+                    ],
+                    "mean": [
+                        5.814814814814816,
+                        3.025925925925926,
+                        3.7620370370370373,
+                        1.1981481481481482
+                    ],
+                    "var": [
+                        0.7171879286694103,
+                        0.19525377229080926,
+                        3.1064291838134435,
+                        0.5781447187928669
+                    ],
+                    "n_samples_seen": 108,
+                    "n_features_in": 4,
+                    "columns": [
+                        "sepal length (cm)",
+                        "sepal width (cm)",
+                        "petal length (cm)",
+                        "petal width (cm)"
+                    ],
+                    "scale_method": "scale_normal"
+                }
+            ],
+            "categorical_y": {
+                "0": 0,
+                "1": 1,
+                "2": 2
+            },
+            "ml_task": "multiclass_classification",
+            "add_random_feature": true,
+            "params": {
+                "columns_preprocessing": {
+                    "sepal length (cm)": [
+                        "scale_normal"
+                    ],
+                    "sepal width (cm)": [
+                        "scale_normal"
+                    ],
+                    "petal length (cm)": [
+                        "scale_normal"
+                    ],
+                    "petal width (cm)": [
+                        "scale_normal"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "categorical_to_int"
+                ],
+                "ml_task": "multiclass_classification",
+                "add_random_feature": true
+            }
+        }
+    ],
+    "learners": [
+        {
+            "library_version": "1.8.0",
+            "algorithm_name": "Logistic Regression",
+            "algorithm_short_name": "Linear",
+            "uid": "6faed399-bcc5-4763-9483-311814ced0b3",
+            "params": {
+                "model_type": "Linear",
+                "ml_task": "multiclass_classification",
+                "n_jobs": -1,
+                "seed": 43,
+                "num_class": 3,
+                "explain_level": 1
+            },
+            "name": "learner_fold_0"
+        }
+    ],
+    "params": {
+        "additional": {
+            "max_steps": 1,
+            "max_rows_limit": null,
+            "max_cols_limit": null
+        },
+        "preprocessing": {
+            "columns_preprocessing": {
+                "sepal length (cm)": [
+                    "scale_normal"
+                ],
+                "sepal width (cm)": [
+                    "scale_normal"
+                ],
+                "petal length (cm)": [
+                    "scale_normal"
+                ],
+                "petal width (cm)": [
+                    "scale_normal"
+                ]
+            },
+            "target_preprocessing": [
+                "na_exclude",
+                "categorical_to_int"
+            ],
+            "ml_task": "multiclass_classification",
+            "add_random_feature": true
+        },
+        "validation_strategy": {
+            "validation_type": "split",
+            "train_ratio": 0.9,
+            "shuffle": true,
+            "stratify": true,
+            "X_path": "AutoML_2\\X.data",
+            "y_path": "AutoML_2\\y.data",
+            "results_path": "AutoML_2"
+        },
+        "learner": {
+            "model_type": "Linear",
+            "ml_task": "multiclass_classification",
+            "n_jobs": -1,
+            "seed": 43,
+            "num_class": 3,
+            "explain_level": 1
+        },
+        "automl_random_state": 42,
+        "ml_task": "multiclass_classification",
+        "explain_level": 1,
+        "name": "2_Linear_RandomFeature",
+        "status": "initialized",
+        "final_loss": null,
+        "train_time": null,
+        "data_type": "original",
+        "max_time_for_learner": 60
+    },
+    "saved": [
+        "2_Linear_RandomFeature\\learner_fold_0.linear"
+    ],
+    "predictions_fname": "2_Linear_RandomFeature\\predictions_validation.csv",
+    "metric_name": "accuracy",
+    "final_loss": "-1.0",
+    "train_time": 0.91023850440979,
+    "is_stacked": false,
+    "joblib_version": "1.5.3"
+}

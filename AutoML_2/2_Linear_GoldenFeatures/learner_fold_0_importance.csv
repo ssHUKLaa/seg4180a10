@@ -1,0 +1,15 @@
+feature,mean_importance
+sepal width (cm),-0.006658420805398982
+sepal length (cm)_ratio_petal width (cm),0.005973372367131524
+sepal width (cm)_ratio_petal width (cm),0.008588429597729322
+sepal length (cm),0.013154566769948603
+petal length (cm)_ratio_sepal length (cm),0.031593470636475086
+sepal width (cm)_diff_petal length (cm),0.03385886599115754
+petal width (cm)_ratio_sepal length (cm),0.03610543145878177
+petal length (cm),0.0368358987729416
+petal width (cm),0.04024856410675502
+petal width (cm)_multiply_sepal length (cm),0.04340047353667823
+petal width (cm)_ratio_sepal width (cm),0.04377869649624929
+sepal length (cm)_ratio_petal length (cm),0.044481321742826374
+sepal length (cm)_diff_petal length (cm),0.061812364349523065
+petal width (cm)_multiply_petal length (cm),0.09941931902748462

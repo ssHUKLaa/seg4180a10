@@ -1,0 +1,188 @@
+{
+    "uid": "0f091080-37b8-46c4-aaf3-9c7c9009131e",
+    "name": "2_Linear_KMeansFeatures",
+    "preprocessing": [
+        {
+            "kmeans": {
+                "new_features": [
+                    "Dist_Cluster_0",
+                    "Dist_Cluster_1",
+                    "Dist_Cluster_2",
+                    "Dist_Cluster_3",
+                    "Cluster"
+                ],
+                "result_file": "2_Linear_KMeansFeatures\\kmeans_fold_0.joblib",
+                "input_columns": [
+                    "sepal length (cm)",
+                    "sepal width (cm)",
+                    "petal length (cm)",
+                    "petal width (cm)"
+                ]
+            },
+            "scale": [
+                {
+                    "scale": [
+                        0.8468694873883521,
+                        0.44187529042797724,
+                        1.7625065060343588,
+                        0.760358283175022,
+                        1.046740316683161,
+                        1.4678477146591231,
+                        1.1413346806612483,
+                        1.428124101411345,
+                        1.0046189622236181
+                    ],
+                    "mean": [
+                        5.814814814814816,
+                        3.025925925925926,
+                        3.7620370370370373,
+                        1.1981481481481482,
+                        2.127705055810227,
+                        2.6153876970222405,
+                        1.9297847537092816,
+                        2.692410474089328,
+                        1.5
+                    ],
+                    "var": [
+                        0.7171879286694103,
+                        0.19525377229080926,
+                        3.1064291838134435,
+                        0.5781447187928669,
+                        1.0956652905699642,
+                        2.1545769134300103,
+                        1.3026448532801138,
+                        2.0395384490319617,
+                        1.0092592592592593
+                    ],
+                    "n_samples_seen": 108,
+                    "n_features_in": 9,
+                    "columns": [
+                        "sepal length (cm)",
+                        "sepal width (cm)",
+                        "petal length (cm)",
+                        "petal width (cm)",
+                        "Dist_Cluster_0",
+                        "Dist_Cluster_1",
+                        "Dist_Cluster_2",
+                        "Dist_Cluster_3",
+                        "Cluster"
+                    ],
+                    "scale_method": "scale_normal"
+                }
+            ],
+            "categorical_y": {
+                "0": 0,
+                "1": 1,
+                "2": 2
+            },
+            "ml_task": "multiclass_classification",
+            "params": {
+                "columns_preprocessing": {
+                    "sepal length (cm)": [
+                        "scale_normal"
+                    ],
+                    "sepal width (cm)": [
+                        "scale_normal"
+                    ],
+                    "petal length (cm)": [
+                        "scale_normal"
+                    ],
+                    "petal width (cm)": [
+                        "scale_normal"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "categorical_to_int"
+                ],
+                "ml_task": "multiclass_classification",
+                "kmeans_features": {
+                    "results_path": "AutoML_2"
+                }
+            }
+        }
+    ],
+    "learners": [
+        {
+            "library_version": "1.8.0",
+            "algorithm_name": "Logistic Regression",
+            "algorithm_short_name": "Linear",
+            "uid": "b7ee22bc-90d8-4773-8e0a-5dc3d09fb185",
+            "params": {
+                "model_type": "Linear",
+                "ml_task": "multiclass_classification",
+                "n_jobs": -1,
+                "seed": 43,
+                "num_class": 3,
+                "explain_level": 1
+            },
+            "name": "learner_fold_0"
+        }
+    ],
+    "params": {
+        "additional": {
+            "max_steps": 1,
+            "max_rows_limit": null,
+            "max_cols_limit": null
+        },
+        "preprocessing": {
+            "columns_preprocessing": {
+                "sepal length (cm)": [
+                    "scale_normal"
+                ],
+                "sepal width (cm)": [
+                    "scale_normal"
+                ],
+                "petal length (cm)": [
+                    "scale_normal"
+                ],
+                "petal width (cm)": [
+                    "scale_normal"
+                ]
+            },
+            "target_preprocessing": [
+                "na_exclude",
+                "categorical_to_int"
+            ],
+            "ml_task": "multiclass_classification",
+            "kmeans_features": {
+                "results_path": "AutoML_2"
+            }
+        },
+        "validation_strategy": {
+            "validation_type": "split",
+            "train_ratio": 0.9,
+            "shuffle": true,
+            "stratify": true,
+            "X_path": "AutoML_2\\X.data",
+            "y_path": "AutoML_2\\y.data",
+            "results_path": "AutoML_2"
+        },
+        "learner": {
+            "model_type": "Linear",
+            "ml_task": "multiclass_classification",
+            "n_jobs": -1,
+            "seed": 43,
+            "num_class": 3,
+            "explain_level": 1
+        },
+        "automl_random_state": 42,
+        "ml_task": "multiclass_classification",
+        "explain_level": 1,
+        "name": "2_Linear_KMeansFeatures",
+        "status": "initialized",
+        "final_loss": null,
+        "train_time": null,
+        "data_type": "original_kmeans_features",
+        "max_time_for_learner": 60
+    },
+    "saved": [
+        "2_Linear_KMeansFeatures\\learner_fold_0.linear"
+    ],
+    "predictions_fname": "2_Linear_KMeansFeatures\\predictions_validation.csv",
+    "metric_name": "accuracy",
+    "final_loss": "-1.0",
+    "train_time": 7.295469045639038,
+    "is_stacked": false,
+    "joblib_version": "1.5.3"
+}

@@ -1,0 +1,273 @@
+{
+    "uid": "d0ab7b55-a361-48e6-9f68-6779c3d0aa5d",
+    "name": "2_Linear_GoldenFeatures",
+    "preprocessing": [
+        {
+            "golden_features": {
+                "new_features": [
+                    {
+                        "feature1": "sepal length (cm)",
+                        "feature2": "petal length (cm)",
+                        "operation": "ratio",
+                        "score": 0.5391144738
+                    },
+                    {
+                        "feature1": "petal length (cm)",
+                        "feature2": "sepal length (cm)",
+                        "operation": "ratio",
+                        "score": 0.5391144738
+                    },
+                    {
+                        "feature1": "petal width (cm)",
+                        "feature2": "sepal length (cm)",
+                        "operation": "ratio",
+                        "score": 0.5938430432
+                    },
+                    {
+                        "feature1": "sepal length (cm)",
+                        "feature2": "petal width (cm)",
+                        "operation": "ratio",
+                        "score": 0.5938430432
+                    },
+                    {
+                        "feature1": "petal width (cm)",
+                        "feature2": "sepal length (cm)",
+                        "operation": "multiply",
+                        "score": 1.3349501255
+                    },
+                    {
+                        "feature1": "petal width (cm)",
+                        "feature2": "sepal width (cm)",
+                        "operation": "ratio",
+                        "score": 1.3777369885
+                    },
+                    {
+                        "feature1": "sepal width (cm)",
+                        "feature2": "petal width (cm)",
+                        "operation": "ratio",
+                        "score": 1.3777369885
+                    },
+                    {
+                        "feature1": "petal width (cm)",
+                        "feature2": "petal length (cm)",
+                        "operation": "multiply",
+                        "score": 1.7799335007
+                    },
+                    {
+                        "feature1": "sepal length (cm)",
+                        "feature2": "petal length (cm)",
+                        "operation": "diff",
+                        "score": 1.9338721538
+                    },
+                    {
+                        "feature1": "sepal width (cm)",
+                        "feature2": "petal length (cm)",
+                        "operation": "diff",
+                        "score": 2.2249168759
+                    }
+                ],
+                "new_columns": [
+                    "sepal length (cm)_ratio_petal length (cm)",
+                    "petal length (cm)_ratio_sepal length (cm)",
+                    "petal width (cm)_ratio_sepal length (cm)",
+                    "sepal length (cm)_ratio_petal width (cm)",
+                    "petal width (cm)_multiply_sepal length (cm)",
+                    "petal width (cm)_ratio_sepal width (cm)",
+                    "sepal width (cm)_ratio_petal width (cm)",
+                    "petal width (cm)_multiply_petal length (cm)",
+                    "sepal length (cm)_diff_petal length (cm)",
+                    "sepal width (cm)_diff_petal length (cm)"
+                ],
+                "ml_task": "multiclass_classification"
+            },
+            "scale": [
+                {
+                    "scale": [
+                        0.8468694873883521,
+                        0.44187529042797724,
+                        1.7625065060343588,
+                        0.760358283175022,
+                        1.0094714716232818,
+                        0.23755590580397593,
+                        0.1129876082640413,
+                        11.444387373750352,
+                        5.303197291155244,
+                        0.26353034402354086,
+                        8.262611500708179,
+                        4.762811644390856,
+                        1.0850378328728598,
+                        1.9698871152717305
+                    ],
+                    "mean": [
+                        5.814814814814816,
+                        3.025925925925926,
+                        3.7620370370370373,
+                        1.1981481481481482,
+                        1.98796624333838,
+                        0.6210086427414288,
+                        0.1942568518055204,
+                        10.648761751819867,
+                        7.501481481481481,
+                        0.41510535913588603,
+                        6.672131253321269,
+                        5.8025925925925925,
+                        2.0527777777777776,
+                        -0.7361111111111113
+                    ],
+                    "var": [
+                        0.7171879286694103,
+                        0.19525377229080926,
+                        3.1064291838134435,
+                        0.5781447187928669,
+                        1.0190326520212742,
+                        0.05643280838234748,
+                        0.012766199621228455,
+                        130.97400236045647,
+                        28.12390150891632,
+                        0.0694482422211658,
+                        68.27074881163506,
+                        22.68437475994513,
+                        1.177307098765432,
+                        3.8804552469135802
+                    ],
+                    "n_samples_seen": 108,
+                    "n_features_in": 14,
+                    "columns": [
+                        "sepal length (cm)",
+                        "sepal width (cm)",
+                        "petal length (cm)",
+                        "petal width (cm)",
+                        "sepal length (cm)_ratio_petal length (cm)",
+                        "petal length (cm)_ratio_sepal length (cm)",
+                        "petal width (cm)_ratio_sepal length (cm)",
+                        "sepal length (cm)_ratio_petal width (cm)",
+                        "petal width (cm)_multiply_sepal length (cm)",
+                        "petal width (cm)_ratio_sepal width (cm)",
+                        "sepal width (cm)_ratio_petal width (cm)",
+                        "petal width (cm)_multiply_petal length (cm)",
+                        "sepal length (cm)_diff_petal length (cm)",
+                        "sepal width (cm)_diff_petal length (cm)"
+                    ],
+                    "scale_method": "scale_normal"
+                }
+            ],
+            "categorical_y": {
+                "0": 0,
+                "1": 1,
+                "2": 2
+            },
+            "ml_task": "multiclass_classification",
+            "params": {
+                "columns_preprocessing": {
+                    "sepal length (cm)": [
+                        "scale_normal"
+                    ],
+                    "sepal width (cm)": [
+                        "scale_normal"
+                    ],
+                    "petal length (cm)": [
+                        "scale_normal"
+                    ],
+                    "petal width (cm)": [
+                        "scale_normal"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "categorical_to_int"
+                ],
+                "ml_task": "multiclass_classification",
+                "golden_features": {
+                    "results_path": "AutoML_2",
+                    "ml_task": "multiclass_classification",
+                    "n_jobs": -1
+                }
+            }
+        }
+    ],
+    "learners": [
+        {
+            "library_version": "1.8.0",
+            "algorithm_name": "Logistic Regression",
+            "algorithm_short_name": "Linear",
+            "uid": "ad3d1570-5828-4d02-b535-a5ae254eface",
+            "params": {
+                "model_type": "Linear",
+                "ml_task": "multiclass_classification",
+                "n_jobs": -1,
+                "seed": 43,
+                "num_class": 3,
+                "explain_level": 1
+            },
+            "name": "learner_fold_0"
+        }
+    ],
+    "params": {
+        "additional": {
+            "max_steps": 1,
+            "max_rows_limit": null,
+            "max_cols_limit": null
+        },
+        "preprocessing": {
+            "columns_preprocessing": {
+                "sepal length (cm)": [
+                    "scale_normal"
+                ],
+                "sepal width (cm)": [
+                    "scale_normal"
+                ],
+                "petal length (cm)": [
+                    "scale_normal"
+                ],
+                "petal width (cm)": [
+                    "scale_normal"
+                ]
+            },
+            "target_preprocessing": [
+                "na_exclude",
+                "categorical_to_int"
+            ],
+            "ml_task": "multiclass_classification",
+            "golden_features": {
+                "results_path": "AutoML_2",
+                "ml_task": "multiclass_classification",
+                "n_jobs": -1
+            }
+        },
+        "validation_strategy": {
+            "validation_type": "split",
+            "train_ratio": 0.9,
+            "shuffle": true,
+            "stratify": true,
+            "X_path": "AutoML_2\\X.data",
+            "y_path": "AutoML_2\\y.data",
+            "results_path": "AutoML_2"
+        },
+        "learner": {
+            "model_type": "Linear",
+            "ml_task": "multiclass_classification",
+            "n_jobs": -1,
+            "seed": 43,
+            "num_class": 3,
+            "explain_level": 1
+        },
+        "automl_random_state": 42,
+        "ml_task": "multiclass_classification",
+        "explain_level": 1,
+        "name": "2_Linear_GoldenFeatures",
+        "status": "initialized",
+        "final_loss": null,
+        "train_time": null,
+        "data_type": "original_golden_features",
+        "max_time_for_learner": 60
+    },
+    "saved": [
+        "2_Linear_GoldenFeatures\\learner_fold_0.linear"
+    ],
+    "predictions_fname": "2_Linear_GoldenFeatures\\predictions_validation.csv",
+    "metric_name": "accuracy",
+    "final_loss": "-1.0",
+    "train_time": 1.0790183544158936,
+    "is_stacked": false,
+    "joblib_version": "1.5.3"
+}

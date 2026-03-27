@@ -1,0 +1,82 @@
+name,model_type,metric_type,metric_value,train_time
+1_DecisionTree,Decision Tree,accuracy,0.9166666666666666,7.41
+2_Linear,Linear,accuracy,1.0,5.17
+3_Default_LightGBM,LightGBM,accuracy,1.0,5.51
+4_Default_Xgboost,Xgboost,accuracy,1.0,5.76
+5_Default_CatBoost,CatBoost,accuracy,1.0,5.48
+6_Default_RandomForest,Random Forest,accuracy,1.0,1.41
+7_Default_ExtraTrees,Extra Trees,accuracy,1.0,2.07
+8_Default_NearestNeighbors,Nearest Neighbors,accuracy,0.8333333333333334,1.45
+18_LightGBM,LightGBM,accuracy,0.9166666666666666,2.17
+9_Xgboost,Xgboost,accuracy,1.0,2.35
+27_CatBoost,CatBoost,accuracy,1.0,2.04
+36_RandomForest,Random Forest,accuracy,1.0,2.97
+45_ExtraTrees,Extra Trees,accuracy,1.0,3.08
+54_NearestNeighbors,Nearest Neighbors,accuracy,0.9166666666666666,1.55
+19_LightGBM,LightGBM,accuracy,0.9166666666666666,2.74
+10_Xgboost,Xgboost,accuracy,0.3333333333333333,2.35
+28_CatBoost,CatBoost,accuracy,1.0,2.07
+37_RandomForest,Random Forest,accuracy,1.0,2.96
+46_ExtraTrees,Extra Trees,accuracy,1.0,2.84
+55_NearestNeighbors,Nearest Neighbors,accuracy,0.9166666666666666,1.56
+20_LightGBM,LightGBM,accuracy,1.0,2.24
+11_Xgboost,Xgboost,accuracy,1.0,2.43
+29_CatBoost,CatBoost,accuracy,1.0,2.14
+38_RandomForest,Random Forest,accuracy,1.0,2.92
+47_ExtraTrees,Extra Trees,accuracy,1.0,2.95
+56_NearestNeighbors,Nearest Neighbors,accuracy,0.9166666666666666,1.59
+21_LightGBM,LightGBM,accuracy,1.0,2.73
+12_Xgboost,Xgboost,accuracy,1.0,2.44
+30_CatBoost,CatBoost,accuracy,1.0,2.17
+39_RandomForest,Random Forest,accuracy,1.0,3.3
+48_ExtraTrees,Extra Trees,accuracy,1.0,3.07
+57_NearestNeighbors,Nearest Neighbors,accuracy,0.9166666666666666,1.6
+22_LightGBM,LightGBM,accuracy,1.0,2.41
+13_Xgboost,Xgboost,accuracy,0.3333333333333333,2.42
+31_CatBoost,CatBoost,accuracy,1.0,2.27
+40_RandomForest,Random Forest,accuracy,1.0,3.47
+49_ExtraTrees,Extra Trees,accuracy,1.0,2.77
+58_NearestNeighbors,Nearest Neighbors,accuracy,0.9166666666666666,1.73
+23_LightGBM,LightGBM,accuracy,1.0,2.76
+14_Xgboost,Xgboost,accuracy,1.0,2.67
+32_CatBoost,CatBoost,accuracy,1.0,2.24
+41_RandomForest,Random Forest,accuracy,1.0,3.23
+50_ExtraTrees,Extra Trees,accuracy,1.0,2.97
+59_NearestNeighbors,Nearest Neighbors,accuracy,0.9166666666666666,1.67
+24_LightGBM,LightGBM,accuracy,0.9166666666666666,2.32
+15_Xgboost,Xgboost,accuracy,0.3333333333333333,2.44
+33_CatBoost,CatBoost,accuracy,1.0,2.32
+42_RandomForest,Random Forest,accuracy,1.0,3.1
+51_ExtraTrees,Extra Trees,accuracy,1.0,3.14
+60_NearestNeighbors,Nearest Neighbors,accuracy,0.9166666666666666,1.7
+25_LightGBM,LightGBM,accuracy,1.0,2.69
+16_Xgboost,Xgboost,accuracy,1.0,2.72
+2_Linear_GoldenFeatures,Linear,accuracy,1.0,2.41
+3_Default_LightGBM_GoldenFeatures,LightGBM,accuracy,1.0,2.85
+4_Default_Xgboost_GoldenFeatures,Xgboost,accuracy,1.0,4.01
+2_Linear_KMeansFeatures,Linear,accuracy,1.0,8.5
+3_Default_LightGBM_KMeansFeatures,LightGBM,accuracy,0.9166666666666666,2.95
+4_Default_Xgboost_KMeansFeatures,Xgboost,accuracy,1.0,3.63
+2_Linear_RandomFeature,Linear,accuracy,1.0,2.12
+61_LightGBM,LightGBM,accuracy,1.0,2.94
+62_LightGBM,LightGBM,accuracy,1.0,3.0
+63_Xgboost,Xgboost,accuracy,1.0,2.75
+64_Xgboost,Xgboost,accuracy,1.0,2.76
+65_CatBoost,CatBoost,accuracy,1.0,2.37
+66_ExtraTrees,Extra Trees,accuracy,1.0,3.21
+67_ExtraTrees,Extra Trees,accuracy,1.0,3.17
+68_RandomForest,Random Forest,accuracy,1.0,3.27
+69_RandomForest,Random Forest,accuracy,1.0,3.37
+70_CatBoost,CatBoost,accuracy,1.0,2.4
+71_Xgboost,Xgboost,accuracy,1.0,2.77
+72_Xgboost,Xgboost,accuracy,1.0,2.7
+73_RandomForest,Random Forest,accuracy,1.0,3.42
+74_ExtraTrees,Extra Trees,accuracy,1.0,3.23
+75_CatBoost,CatBoost,accuracy,1.0,2.68
+76_CatBoost,CatBoost,accuracy,1.0,2.57
+77_ExtraTrees,Extra Trees,accuracy,1.0,3.29
+78_ExtraTrees,Extra Trees,accuracy,1.0,3.17
+79_RandomForest,Random Forest,accuracy,1.0,3.34
+80_RandomForest,Random Forest,accuracy,1.0,3.42
+81_CatBoost,CatBoost,accuracy,1.0,2.52
+Ensemble,Ensemble,accuracy,1.0,12.64

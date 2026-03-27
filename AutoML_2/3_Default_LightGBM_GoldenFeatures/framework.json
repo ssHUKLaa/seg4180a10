@@ -1,0 +1,193 @@
+{
+    "uid": "ea9d66ea-e312-4064-906b-a8bd6e8c08c2",
+    "name": "3_Default_LightGBM_GoldenFeatures",
+    "preprocessing": [
+        {
+            "golden_features": {
+                "new_features": [
+                    {
+                        "feature1": "sepal length (cm)",
+                        "feature2": "petal length (cm)",
+                        "operation": "ratio",
+                        "score": 0.5391144738
+                    },
+                    {
+                        "feature1": "petal length (cm)",
+                        "feature2": "sepal length (cm)",
+                        "operation": "ratio",
+                        "score": 0.5391144738
+                    },
+                    {
+                        "feature1": "petal width (cm)",
+                        "feature2": "sepal length (cm)",
+                        "operation": "ratio",
+                        "score": 0.5938430432
+                    },
+                    {
+                        "feature1": "sepal length (cm)",
+                        "feature2": "petal width (cm)",
+                        "operation": "ratio",
+                        "score": 0.5938430432
+                    },
+                    {
+                        "feature1": "petal width (cm)",
+                        "feature2": "sepal length (cm)",
+                        "operation": "multiply",
+                        "score": 1.3349501255
+                    },
+                    {
+                        "feature1": "petal width (cm)",
+                        "feature2": "sepal width (cm)",
+                        "operation": "ratio",
+                        "score": 1.3777369885
+                    },
+                    {
+                        "feature1": "sepal width (cm)",
+                        "feature2": "petal width (cm)",
+                        "operation": "ratio",
+                        "score": 1.3777369885
+                    },
+                    {
+                        "feature1": "petal width (cm)",
+                        "feature2": "petal length (cm)",
+                        "operation": "multiply",
+                        "score": 1.7799335007
+                    },
+                    {
+                        "feature1": "sepal length (cm)",
+                        "feature2": "petal length (cm)",
+                        "operation": "diff",
+                        "score": 1.9338721538
+                    },
+                    {
+                        "feature1": "sepal width (cm)",
+                        "feature2": "petal length (cm)",
+                        "operation": "diff",
+                        "score": 2.2249168759
+                    }
+                ],
+                "new_columns": [
+                    "sepal length (cm)_ratio_petal length (cm)",
+                    "petal length (cm)_ratio_sepal length (cm)",
+                    "petal width (cm)_ratio_sepal length (cm)",
+                    "sepal length (cm)_ratio_petal width (cm)",
+                    "petal width (cm)_multiply_sepal length (cm)",
+                    "petal width (cm)_ratio_sepal width (cm)",
+                    "sepal width (cm)_ratio_petal width (cm)",
+                    "petal width (cm)_multiply_petal length (cm)",
+                    "sepal length (cm)_diff_petal length (cm)",
+                    "sepal width (cm)_diff_petal length (cm)"
+                ],
+                "ml_task": "multiclass_classification"
+            },
+            "categorical_y": {
+                "0": 0,
+                "1": 1,
+                "2": 2
+            },
+            "ml_task": "multiclass_classification",
+            "params": {
+                "columns_preprocessing": {},
+                "target_preprocessing": [
+                    "na_exclude",
+                    "categorical_to_int"
+                ],
+                "ml_task": "multiclass_classification",
+                "golden_features": {
+                    "results_path": "AutoML_2",
+                    "ml_task": "multiclass_classification",
+                    "n_jobs": -1
+                }
+            }
+        }
+    ],
+    "learners": [
+        {
+            "library_version": "4.6.0",
+            "algorithm_name": "LightGBM",
+            "algorithm_short_name": "LightGBM",
+            "uid": "4e874208-4ff0-4fb9-aea6-c59c66cb07e7",
+            "params": {
+                "model_type": "LightGBM",
+                "ml_task": "multiclass_classification",
+                "n_jobs": -1,
+                "objective": "multiclass",
+                "num_leaves": 63,
+                "learning_rate": 0.05,
+                "feature_fraction": 0.9,
+                "bagging_fraction": 0.9,
+                "min_data_in_leaf": 10,
+                "seed": 3,
+                "metric": "custom",
+                "custom_eval_metric_name": "accuracy",
+                "num_class": 3,
+                "explain_level": 1
+            },
+            "name": "learner_fold_0"
+        }
+    ],
+    "params": {
+        "additional": {
+            "max_rounds": 10000,
+            "early_stopping_rounds": 50,
+            "max_rows_limit": null,
+            "max_cols_limit": null
+        },
+        "preprocessing": {
+            "columns_preprocessing": {},
+            "target_preprocessing": [
+                "na_exclude",
+                "categorical_to_int"
+            ],
+            "ml_task": "multiclass_classification",
+            "golden_features": {
+                "results_path": "AutoML_2",
+                "ml_task": "multiclass_classification",
+                "n_jobs": -1
+            }
+        },
+        "validation_strategy": {
+            "validation_type": "split",
+            "train_ratio": 0.9,
+            "shuffle": true,
+            "stratify": true,
+            "X_path": "AutoML_2\\X.data",
+            "y_path": "AutoML_2\\y.data",
+            "results_path": "AutoML_2"
+        },
+        "learner": {
+            "model_type": "LightGBM",
+            "ml_task": "multiclass_classification",
+            "n_jobs": -1,
+            "objective": "multiclass",
+            "num_leaves": 63,
+            "learning_rate": 0.05,
+            "feature_fraction": 0.9,
+            "bagging_fraction": 0.9,
+            "min_data_in_leaf": 10,
+            "seed": 3,
+            "metric": "custom",
+            "custom_eval_metric_name": "accuracy",
+            "num_class": 3,
+            "explain_level": 1
+        },
+        "automl_random_state": 42,
+        "ml_task": "multiclass_classification",
+        "explain_level": 1,
+        "name": "3_Default_LightGBM_GoldenFeatures",
+        "status": "initialized",
+        "final_loss": null,
+        "train_time": null,
+        "data_type": "original_golden_features",
+        "max_time_for_learner": 60
+    },
+    "saved": [
+        "3_Default_LightGBM_GoldenFeatures\\learner_fold_0.lightgbm"
+    ],
+    "predictions_fname": "3_Default_LightGBM_GoldenFeatures\\predictions_validation.csv",
+    "metric_name": "accuracy",
+    "final_loss": "-1.0",
+    "train_time": 1.4313995838165283,
+    "is_stacked": false,
+    "joblib_version": "1.5.3"
+}

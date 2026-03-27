@@ -1,0 +1,77 @@
+{
+    "new_features": [
+        {
+            "feature1": "sepal length (cm)",
+            "feature2": "petal length (cm)",
+            "operation": "ratio",
+            "score": 0.5391144738
+        },
+        {
+            "feature1": "petal length (cm)",
+            "feature2": "sepal length (cm)",
+            "operation": "ratio",
+            "score": 0.5391144738
+        },
+        {
+            "feature1": "petal width (cm)",
+            "feature2": "sepal length (cm)",
+            "operation": "ratio",
+            "score": 0.5938430432
+        },
+        {
+            "feature1": "sepal length (cm)",
+            "feature2": "petal width (cm)",
+            "operation": "ratio",
+            "score": 0.5938430432
+        },
+        {
+            "feature1": "petal width (cm)",
+            "feature2": "sepal length (cm)",
+            "operation": "multiply",
+            "score": 1.3349501255
+        },
+        {
+            "feature1": "petal width (cm)",
+            "feature2": "sepal width (cm)",
+            "operation": "ratio",
+            "score": 1.3777369885
+        },
+        {
+            "feature1": "sepal width (cm)",
+            "feature2": "petal width (cm)",
+            "operation": "ratio",
+            "score": 1.3777369885
+        },
+        {
+            "feature1": "petal width (cm)",
+            "feature2": "petal length (cm)",
+            "operation": "multiply",
+            "score": 1.7799335007
+        },
+        {
+            "feature1": "sepal length (cm)",
+            "feature2": "petal length (cm)",
+            "operation": "diff",
+            "score": 1.9338721538
+        },
+        {
+            "feature1": "sepal width (cm)",
+            "feature2": "petal length (cm)",
+            "operation": "diff",
+            "score": 2.2249168759
+        }
+    ],
+    "new_columns": [
+        "sepal length (cm)_ratio_petal length (cm)",
+        "petal length (cm)_ratio_sepal length (cm)",
+        "petal width (cm)_ratio_sepal length (cm)",
+        "sepal length (cm)_ratio_petal width (cm)",
+        "petal width (cm)_multiply_sepal length (cm)",
+        "petal width (cm)_ratio_sepal width (cm)",
+        "sepal width (cm)_ratio_petal width (cm)",
+        "petal width (cm)_multiply_petal length (cm)",
+        "sepal length (cm)_diff_petal length (cm)",
+        "sepal width (cm)_diff_petal length (cm)"
+    ],
+    "ml_task": "multiclass_classification"
+}

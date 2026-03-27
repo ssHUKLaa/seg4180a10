@@ -1,0 +1,14 @@
+if (petal length (cm) <= 2.45) then class: 0 (proba: 100.0%) | based on 36 samples
+
+if (petal length (cm) > 2.45) and (petal width (cm) <= 1.65) and (petal length (cm) <= 4.95) then class: 1 (proba: 100.0%) | based on 34 samples
+
+if (petal length (cm) > 2.45) and (petal width (cm) > 1.65) and (petal length (cm) > 4.85) then class: 2 (proba: 100.0%) | based on 32 samples
+
+if (petal length (cm) > 2.45) and (petal width (cm) <= 1.65) and (petal length (cm) > 4.95) and (petal width (cm) <= 1.55) then class: 2 (proba: 100.0%) | based on 2 samples
+
+if (petal length (cm) > 2.45) and (petal width (cm) > 1.65) and (petal length (cm) <= 4.85) and (sepal width (cm) <= 3.0) then class: 2 (proba: 100.0%) | based on 2 samples
+
+if (petal length (cm) > 2.45) and (petal width (cm) > 1.65) and (petal length (cm) <= 4.85) and (sepal width (cm) > 3.0) then class: 1 (proba: 100.0%) | based on 1 samples
+
+if (petal length (cm) > 2.45) and (petal width (cm) <= 1.65) and (petal length (cm) > 4.95) and (petal width (cm) > 1.55) then class: 1 (proba: 100.0%) | based on 1 samples
+
